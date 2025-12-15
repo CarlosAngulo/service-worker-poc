@@ -1,0 +1,97 @@
+:host {
+    display: block;
+    height: 100vh;
+    margin: 0;
+    background-color: #CCC;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    overflow: auto;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 2rem 0;
+}
+
+.image-wrapper {
+    position: relative;
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    background: #F0F0F0;
+    padding: 40px;
+    text-align: center;
+}
+
+.hero-image {
+    display: block;
+    width: 50%;
+    max-height: 300px;
+    height: auto;
+    object-fit: cover;
+    margin: 0 auto 20px;
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+    padding: 40px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 10px 0;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #333;
+}
+
+.nav-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #333399;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.nav-btn:hover {
+    background: #ff00cc;
+}
+
+.btn-danger {
+    background: #cc3333;
+}
+
+.btn-danger:hover {
+    background: #ff6666;
+}
+
+p {
+    margin: 0;
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .image-wrapper {
+        max-width: 95%;
+    }
+}

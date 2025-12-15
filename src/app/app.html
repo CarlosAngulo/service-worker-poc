@@ -1,0 +1,17 @@
+<main class="main-container">
+  <div class="image-wrapper">
+    <img [src]="imageUrl()" alt="Futuristic City" class="hero-image" />
+    <h1>Assets Cached Image</h1>
+  </div>
+
+  <div class="image-wrapper" style="margin-top: 2rem;">
+    <img [src]="externalImageUrl()" alt="Wikimedia Placeholder" class="hero-image" />
+    <h1>External Cached Image</h1>
+  </div>
+
+  <nav style="display: flex; gap: 1rem; margin-top: 2rem;">
+    <a routerLink="/cached" class="nav-btn">Go to Cached Module</a>
+    <a routerLink="/online" class="nav-btn btn-danger">Go to Online-Only Module</a>
+  </nav>
+</main>
+<router-outlet />
